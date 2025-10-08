@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О библиотеке - Липецкая областная детская библиотека</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Липецкая областная детская библиотека</h1>
+                        <p>Мир знаний и приключений для детей</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="Поиск в электронных каталогах">
+                        <button class="search-btn">
+                            <i class="fas fa-search"></i>
+                        </button>
+                        <div class="search-suggestions"></div>
+                    </div>
+                    <div class="user-menu">
+                        <button class="user-btn">
+                            <i class="fas fa-user"></i>
+                            Личный кабинет
+                        </button>
+                        <div class="dropdown-menu">
+                            <a href="personal.html">Мой профиль</a>
+                            <a href="personal.html#books">Мои книги</a>
+                            <a href="personal.html#events">Мои мероприятия</a>
+                            <a href="#" class="logout">Выйти</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html" class="nav-link">Главная</a></li>
+                    <li class="dropdown">
+                        <a href="about.html" class="nav-link active">О библиотеке <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="about.html">История</a>
+                            <a href="about.html#structure">Структура</a>
+                            <a href="about.html#documents">Документы</a>
+                            <a href="about.html#contacts">Контакты</a>
+                            <a href="about.html#requisites">Реквизиты</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="catalog.html" class="nav-link">Читателям <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="catalog.html">Электронные каталоги</a>
+                            <a href="#">Новинки</a>
+                            <a href="#">Книжные полки</a>
+                            <a href="#">Рекомендации</a>
+                        </div>
+                    </li>
+                    <li><a href="events.html" class="nav-link">Афиша</a></li>
+                    <li><a href="news.html" class="nav-link">Новости</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Краеведение <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#">История края</a>
+                            <a href="#">Писатели Липецка</a>
+                            <a href="#">Краеведческие издания</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="resources.html" class="nav-link">Ресурсы <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="resources.html">Электронные ресурсы</a>
+                            <a href="#">Базы данных</a>
+                            <a href="#">Виртуальные выставки</a>
+                        </div>
+                    </li>
+                    <li><a href="#" class="nav-link">Коллегам</a></li>
+                    <li><a href="#" class="nav-link">Интернет-магазин</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>О библиотеке</h1>
+            <p>Узнайте больше о нашей истории, миссии и ценностях</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="about-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="content-main">
+                    <div class="content-section">
+                        <h2>Наша история</h2>
+                        <p>Липецкая областная детская библиотека была основана в 1950 году и с тех пор является ведущим культурным и образовательным центром для детей и подростков региона.</p>
+                        <p>За годы работы мы создали уникальное пространство, где дети могут не только читать книги, но и развивать свои творческие способности, участвовать в интересных мероприятиях и находить новых друзей.</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>Наша миссия</h2>
+                        <p>Мы стремимся привить детям любовь к чтению, поддержать их интеллектуальное и творческое развитие, создать комфортную среду для обучения и отдыха.</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h2 id="structure">Структура библиотеки</h2>
+                        <div class="structure-grid">
+                            <div class="department-card">
+                                <div class="department-icon">
+                                    <i class="fas fa-child"></i>
+                                </div>
+                                <h3>Детский отдел</h3>
+                                <p>Книги для детей младшего возраста</p>
+                            </div>
+                            <div class="department-card">
+                                <div class="department-icon">
+                                    <i class="fas fa-user-graduate"></i>
+                                </div>
+                                <h3>Подростковый отдел</h3>
+                                <p>Литература для школьников</p>
+                            </div>
+                            <div class="department-card">
+                                <div class="department-icon">
+                                    <i class="fas fa-music"></i>
+                                </div>
+                                <h3>Нотный отдел</h3>
+                                <p>Музыкальные издания</p>
+                            </div>
+                            <div class="department-card">
+                                <div class="department-icon">
+                                    <i class="fas fa-map-marked-alt"></i>
+                                </div>
+                                <h3>Краеведческий отдел</h3>
+                                <p>Литература о Липецком крае</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2 id="documents">Документы</h2>
+                        <div class="documents-list">
+                            <div class="document-item">
+                                <i class="fas fa-file-pdf"></i>
+                                <div class="document-info">
+                                    <h4>Устав библиотеки</h4>
+                                    <p>PDF, 2.4 MB</p>
+                                </div>
+                                <a href="#" class="btn-download">Скачать</a>
+                            </div>
+                            <div class="document-item">
+                                <i class="fas fa-file-pdf"></i>
+                                <div class="document-info">
+                                    <h4>Правила пользования</h4>
+                                    <p>PDF, 1.8 MB</p>
+                                </div>
+                                <a href="#" class="btn-download">Скачать</a>
+                            </div>
+                            <div class="document-item">
+                                <i class="fas fa-file-pdf"></i>
+                                <div class="document-info">
+                                    <h4>Годовой отчет 2023</h4>
+                                    <p>PDF, 3.2 MB</p>
+                                </div>
+                                <a href="#" class="btn-download">Скачать</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2 id="contacts">Контакты</h2>
+                        <div class="contacts-grid">
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>Адрес</h4>
+                                    <p>г. Липецк, ул. Неделина, д. 3б</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h4>Телефон</h4>
+                                    <p>+7 (4742) 74-16-48</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>info@lib48.ru</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h4>Режим работы</h4>
+                                    <p>Пн-Пт: 10:00-19:00</p>
+                                    <p>Сб: 10:00-18:00</p>
+                                    <p>Вс: выходной</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2 id="requisites">Реквизиты</h2>
+                        <div class="requisites-info">
+                            <div class="requisite-item">
+                                <strong>Полное наименование:</strong>
+                                <span>Государственное бюджетное учреждение культуры "Липецкая областная детская библиотека"</span>
+                            </div>
+                            <div class="requisite-item">
+                                <strong>ИНН:</strong>
+                                <span>4823456789</span>
+                            </div>
+                            <div class="requisite-item">
+                                <strong>КПП:</strong>
+                                <span>482301001</span>
+                            </div>
+                            <div class="requisite-item">
+                                <strong>ОГРН:</strong>
+                                <span>1024800000123</span>
+                            </div>
+                            <div class="requisite-item">
+                                <strong>Расчетный счет:</strong>
+                                <span>40702810500000001234</span>
+                            </div>
+                            <div class="requisite-item">
+                                <strong>Банк:</strong>
+                                <span>Отделение Липецк Банка России</span>
+                            </div>
+                            <div class="requisite-item">
+                                <strong>БИК:</strong>
+                                <span>044525123</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="content-sidebar">
+                    <div class="sidebar-card">
+                        <h3>Быстрые ссылки</h3>
+                        <ul class="sidebar-links">
+                            <li><a href="#structure">Структура</a></li>
+                            <li><a href="#documents">Документы</a></li>
+                            <li><a href="#contacts">Контакты</a></li>
+                            <li><a href="#requisites">Реквизиты</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="sidebar-card">
+                        <h3>Важная информация</h3>
+                        <div class="info-item">
+                            <i class="fas fa-exclamation-circle"></i>
+                            <p>Санитарный день - последний четверг месяца</p>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <p>Запись в библиотеку проводится ежедневно</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Липецк, ул. Неделина, д. 3б</p>
+                    <p><i class="fas fa-phone"></i> +7 (4742) 74-16-48</p>
+                    <p><i class="fas fa-envelope"></i> info@lib48.ru</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Режим работы</h3>
+                    <p>Понедельник-пятница: 10:00 - 19:00</p>
+                    <p>Суббота: 10:00 - 18:00</p>
+                    <p>Воскресенье: выходной</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Быстрые ссылки</h3>
+                    <ul>
+                        <li><a href="about.html">О библиотеке</a></li>
+                        <li><a href="catalog.html">Каталоги</a></li>
+                        <li><a href="events.html">Афиша</a></li>
+                        <li><a href="news.html">Новости</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Мы в соцсетях</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-odnoklassniki"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Липецкая областная детская библиотека. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/animations.js"></script>
+</body>
+</html>

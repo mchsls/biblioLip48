@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет - Липецкая областная детская библиотека</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Липецкая областная детская библиотека</h1>
+                        <p>Мир знаний и приключений для детей</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <div class="search-box">
+                        <input type="text" placeholder="Поиск в электронных каталогах">
+                        <button class="search-btn">
+                            <i class="fas fa-search"></i>
+                        </button>
+                        <div class="search-suggestions"></div>
+                    </div>
+                    <div class="user-menu">
+                        <button class="user-btn active">
+                            <i class="fas fa-user"></i>
+                            Иван Петров
+                        </button>
+                        <div class="dropdown-menu">
+                            <a href="personal.html" class="active">Мой профиль</a>
+                            <a href="personal.html#books">Мои книги</a>
+                            <a href="personal.html#events">Мои мероприятия</a>
+                            <a href="#" class="logout">Выйти</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html" class="nav-link">Главная</a></li>
+                    <li class="dropdown">
+                        <a href="about.html" class="nav-link">О библиотеке <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="about.html">История</a>
+                            <a href="about.html#structure">Структура</a>
+                            <a href="about.html#documents">Документы</a>
+                            <a href="about.html#contacts">Контакты</a>
+                            <a href="about.html#requisites">Реквизиты</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="catalog.html" class="nav-link">Читателям <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="catalog.html">Электронные каталоги</a>
+                            <a href="#">Новинки</a>
+                            <a href="#">Книжные полки</a>
+                            <a href="#">Рекомендации</a>
+                        </div>
+                    </li>
+                    <li><a href="events.html" class="nav-link">Афиша</a></li>
+                    <li><a href="news.html" class="nav-link">Новости</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Краеведение <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#">История края</a>
+                            <a href="#">Писатели Липецка</a>
+                            <a href="#">Краеведческие издания</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="resources.html" class="nav-link">Ресурсы <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="resources.html">Электронные ресурсы</a>
+                            <a href="#">Базы данных</a>
+                            <a href="#">Виртуальные выставки</a>
+                        </div>
+                    </li>
+                    <li><a href="#" class="nav-link">Коллегам</a></li>
+                    <li><a href="#" class="nav-link">Интернет-магазин</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Личный кабинет</h1>
+            <p>Управляйте вашими книгами и мероприятиями</p>
+        </div>
+    </section>
+
+    <!-- Personal Dashboard -->
+    <section class="personal-dashboard">
+        <div class="container">
+            <div class="dashboard-grid">
+                <!-- User Profile -->
+                <div class="profile-card">
+                    <div class="profile-header">
+                        <div class="profile-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="profile-info">
+                            <h2>Иван Петров</h2>
+                            <p>Читательский билет: №123456</p>
+                            <span class="status active">Активный</span>
+                        </div>
+                    </div>
+                    
+                    <div class="profile-details">
+                        <div class="detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>ivan.petrov@example.com</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+7 (900) 123-45-67</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-birthday-cake"></i>
+                            <span>12 лет</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Читает с 2020 года</span>
+                        </div>
+                    </div>
+                    
+                    <div class="profile-stats">
+                        <div class="stat">
+                            <div class="stat-number">24</div>
+                            <div class="stat-label">Прочитано книг</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">8</div>
+                            <div class="stat-label">Посещено мероприятий</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="actions-card">
+                    <h3>Быстрые действия</h3>
+                    <div class="actions-grid">
+                        <a href="#books" class="action-btn">
+                            <i class="fas fa-book"></i>
+                            <span>Мои книги</span>
+                        </a>
+                        <a href="#events" class="action-btn">
+                            <i class="fas fa-calendar-check"></i>
+                            <span>Мероприятия</span>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <i class="fas fa-history"></i>
+                            <span>История</span>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <i class="fas fa-heart"></i>
+                            <span>Избранное</span>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <i class="fas fa-cog"></i>
+                            <span>Настройки</span>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Помощь</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Current Books -->
+            <div class="section" id="books">
+                <div class="section-header">
+                    <h2>Текущие книги</h2>
+                    <span class="badge">3 книги</span>
+                </div>
+                
+                <div class="books-grid">
+                    <div class="book-item current">
+                        <div class="book-cover">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="book-details">
+                            <h3>Гарри Поттер и узник Азкабана</h3>
+                            <p class="book-author">Дж.К. Роулинг</p>
+                            <div class="book-meta">
+                                <span class="due-date">
+                                    <i class="fas fa-clock"></i>
+                                    Вернуть до: 25.10.2023
+                                </span>
+                                <span class="days-left warning">Осталось 3 дня</span>
+                            </div>
+                        </div>
+                        <div class="book-actions">
+                            <button class="btn btn-primary btn-sm">Продлить</button>
+                        </div>
+                    </div>
+
+                    <div class="book-item current">
+                        <div class="book-cover">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="book-details">
+                            <h3>Приключения Тома Сойера</h3>
+                            <p class="book-author">Марк Твен</p>
+                            <div class="book-meta">
+                                <span class="due-date">
+                                    <i class="fas fa-clock"></i>
+                                    Вернуть до: 30.10.2023
+                                </span>
+                                <span class="days-left">Осталось 8 дней</span>
+                            </div>
+                        </div>
+                        <div class="book-actions">
+                            <button class="btn btn-primary btn-sm">Продлить</button>
+                        </div>
+                    </div>
+
+                    <div class="book-item current">
+                        <div class="book-cover">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="book-details">
+                            <h3>Волшебник Изумрудного города</h3>
+                            <p class="book-author">А.М. Волков</p>
+                            <div class="book-meta">
+                                <span class="due-date">
+                                    <i class="fas fa-clock"></i>
+                                    Вернуть до: 28.10.2023
+                                </span>
+                                <span class="days-left">Осталось 6 дней</span>
+                            </div>
+                        </div>
+                        <div class="book-actions">
+                            <button class="btn btn-primary btn-sm">Продлить</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reserved Books -->
+            <div class="section">
+                <div class="section-header">
+                    <h2>Забронированные книги</h2>
+                    <span class="badge">2 книги</span>
+                </div>
+                
+                <div class="books-grid">
+                    <div class="book-item reserved">
+                        <div class="book-cover">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="book-details">
+                            <h3>Хоббит, или Туда и обратно</h3>
+                            <p class="book-author">Дж.Р.Р. Толкин</p>
+                            <div class="book-meta">
+                                <span class="reserve-info">
+                                    <i class="fas fa-hourglass-half"></i>
+                                    Готово к выдаче с 20.10.2023
+                                </span>
+                            </div>
+                        </div>
+                        <div class="book-actions">
+                            <button class="btn btn-secondary btn-sm">Отменить</button>
+                        </div>
+                    </div>
+
+                    <div class="book-item reserved">
+                        <div class="book-cover">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="book-details">
+                            <h3>Маленький принц</h3>
+                            <p class="book-author">Антуан де Сент-Экзюпери</p>
+                            <div class="book-meta">
+                                <span class="reserve-info">
+                                    <i class="fas fa-hourglass-half"></i>
+                                    Ожидание: 2 человека перед вами
+                                </span>
+                            </div>
+                        </div>
+                        <div class="book-actions">
+                            <button class="btn btn-secondary btn-sm">Отменить</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- My Events -->
+            <div class="section" id="events">
+                <div class="section-header">
+                    <h2>Мои мероприятия</h2>
+                    <span class="badge">2 мероприятия</span>
+                </div>
+                
+                <div class="events-list">
+                    <div class="event-item registered">
+                        <div class="event-date">
+                            <span class="day">15</span>
+                            <span class="month">окт</span>
+                        </div>
+                        <div class="event-details">
+                            <h3>Встреча с детским писателем</h3>
+                            <p>Биографический портрет к 136-летию со дня рождения Н.А. Бунина</p>
+                            <div class="event-meta">
+                                <span><i class="fas fa-clock"></i> 13:00</span>
+                                <span><i class="fas fa-map-marker-alt"></i> ул. Неделина, д. 3б</span>
+                            </div>
+                        </div>
+                        <div class="event-status">
+                            <span class="status-badge confirmed">Подтверждено</span>
+                            <button class="btn btn-secondary btn-sm">Отменить</button>
+                        </div>
+                    </div>
+
+                    <div class="event-item registered">
+                        <div class="event-date">
+                            <span class="day">22</span>
+                            <span class="month">окт</span>
+                        </div>
+                        <div class="event-details">
+                            <h3>Мастер-класс по изготовлению записных книжек</h3>
+                            <p>Создай свою уникальную книгу</p>
+                            <div class="event-meta">
+                                <span><i class="fas fa-clock"></i> 11:00</span>
+                                <span><i class="fas fa-map-marker-alt"></i> ул. Неделина, д. 3б</span>
+                            </div>
+                        </div>
+                        <div class="event-status">
+                            <span class="status-badge confirmed">Подтверждено</span>
+                            <button class="btn btn-secondary btn-sm">Отменить</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reading History -->
+            <div class="section">
+                <div class="section-header">
+                    <h2>История чтения</h2>
+                    <a href="#" class="view-all">Вся история <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="history-grid">
+                    <div class="history-item">
+                        <div class="book-cover small">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="history-details">
+                            <h4>Приключения Незнайки</h4>
+                            <p class="author">Н.Н. Носов</p>
+                            <span class="date">Прочитано: 10.10.2023</span>
+                        </div>
+                        <div class="history-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <button class="btn-link">Написать отзыв</button>
+                        </div>
+                    </div>
+
+                    <div class="history-item">
+                        <div class="book-cover small">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="history-details">
+                            <h4>Денискины рассказы</h4>
+                            <p class="author">В. Драгунский</p>
+                            <span class="date">Прочитано: 05.10.2023</span>
+                        </div>
+                        <div class="history-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <button class="btn-link">Написать отзыв</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Липецк, ул. Неделина, д. 3б</p>
+                    <p><i class="fas fa-phone"></i> +7 (4742) 74-16-48</p>
+                    <p><i class="fas fa-envelope"></i> info@lib48.ru</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Режим работы</h3>
+                    <p>Понедельник-пятница: 10:00 - 19:00</p>
+                    <p>Суббота: 10:00 - 18:00</p>
+                    <p>Воскресенье: выходной</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Быстрые ссылки</h3>
+                    <ul>
+                        <li><a href="about.html">О библиотеке</a></li>
+                        <li><a href="catalog.html">Каталоги</a></li>
+                        <li><a href="events.html">Афиша</a></li>
+                        <li><a href="news.html">Новости</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Мы в соцсетях</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-odnoklassniki"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Липецкая областная детская библиотека. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/animations.js"></script>
+    <script src="../js/personal.js"></script>
+</body>
+</html>
